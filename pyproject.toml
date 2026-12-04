@@ -12,9 +12,11 @@ dependencies = [
     "langchain-community>=0.4.2",
     "langchain-google-genai>=4.5.3",
     "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
     "langchain-openai>=1.8.5",
     "langchain-tavily>=0.2.18",
     "langsmith>=0.16.2",
+    "mcp>=1.30.0",
     "python-dotenv>=1.2.4",
 ]
 
