@@ -1,0 +1,6 @@
+topic,content
+RAG,RAG grounds responses in retrieved documents.
+Document loaders,Document loaders ingest data from different sources.
+Text splitters,Text splitters divide documents into smaller chunks.
+Embeddings,Embeddings enable semantic similarity searches.
+Retrievers,Retrievers find relevant context for generation.

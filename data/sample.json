@@ -1,0 +1,10 @@
+[
+    {
+        "topic": "RAG",
+        "content": "RAG uses external knowledge to improve model responses."
+    },
+    {
+        "topic": "Embeddings",
+        "content": "Embeddings represent text as numerical vectors."
+    }
+]

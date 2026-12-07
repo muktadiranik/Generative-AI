@@ -1,0 +1,3 @@
+topic,description
+RAG,Retrieval-Augmented Generation uses external knowledge to improve responses.
+Embeddings,Embeddings represent text as numerical vectors.
