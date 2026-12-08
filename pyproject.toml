@@ -27,6 +27,7 @@ dependencies = [
     "python-dotenv>=1.2.4",
     "sentence-transformers>=6.3.0",
     "tqdm>=4.70.1",
+    "typesense>=2.2.0",
 ]
 
 [project.scripts]

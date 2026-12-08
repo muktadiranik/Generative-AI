@@ -901,6 +901,7 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "sentence-transformers" },
     { name = "tqdm" },
+    { name = "typesense" },
 ]
 
 [package.metadata]
@@ -924,6 +925,7 @@ requires-dist = [
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
     { name = "tqdm", specifier = ">=4.70.1" },
+    { name = "typesense", specifier = ">=2.2.0" },
 ]
 
 [[package]]
@@ -4426,6 +4428,19 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz", hash = "sha256:8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a", size = 205982, upload-time = "2026-11-26T08:20:50.693Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d9/43/a3e7ce867dc4fa852f4223ada99d29bc9ba5faf32496b63ec587cd10a0d7/typer-0.29.3-py3-none-any.whl", hash = "sha256:1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c", size = 121082, upload-time = "2026-11-26T08:20:49.527Z" },
+]
+
+[[package]]
+name = "typesense"
+version = "2.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "httpx" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/62/16/6b1d5391cd63e918bbfed609b8aecb13dd7adb185a9e820c74e66f523007/typesense-2.2.0.tar.gz", hash = "sha256:a76923f05bc55662acbd7fe247fbeacf05ad84b98964e05b2d70db4dd71f306a", size = 108321, upload-time = "2026-11-25T14:28:40.586Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cc/c2/3f93427e0f8aed7b1db87c246d321b8c94ae180e1ce5bcfa92d0e2177049/typesense-2.2.0-py3-none-any.whl", hash = "sha256:2b14cfaa284e89d183a3b9c76966f6dff62f7b430f8a822792e2287af6a1f2cb", size = 175111, upload-time = "2026-11-25T14:28:38.963Z" },
 ]
 
 [[package]]
