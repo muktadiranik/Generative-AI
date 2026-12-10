@@ -23,6 +23,7 @@ dependencies = [
     "langsmith>=0.16.2",
     "lxml>=6.2.1",
     "mcp>=1.30.0",
+    "pillow>=13.0.0",
     "pymupdf>=2.2",
     "pypdf>=7.2.0",
     "python-dotenv>=1.2.4",
