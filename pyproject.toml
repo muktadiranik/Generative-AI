@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
     "jq>=1.13.0",
     "langchain>=1.5.2",
     "langchain-community>=0.4.2",
