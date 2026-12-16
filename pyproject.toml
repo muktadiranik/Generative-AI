@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "chromadb>=1.5.9",
+    "deepagents>=0.7.53",
     "faiss-cpu>=1.16.1",
     "jq>=1.13.0",
     "langchain>=1.5.2",
@@ -30,6 +31,7 @@ dependencies = [
     "pypdf>=7.2.0",
     "python-dotenv>=1.2.4",
     "sentence-transformers>=6.3.0",
+    "tavily>=1.1.0",
     "tqdm>=4.70.1",
     "typesense>=2.2.0",
 ]
